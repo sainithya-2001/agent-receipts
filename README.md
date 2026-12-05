@@ -1,6 +1,6 @@
 # Proof of Intent
 
-[![Demo video](https://img.youtube.com/vi/2_8M0kO0pIc/maxresdefault.jpg)](https://youtu.be/2_8M0kO0pIc)
+
 
 [![CI](https://github.com/sainithya-2001/agent-receipts/actions/workflows/ci.yml/badge.svg)](https://github.com/sainithya-2001/agent-receipts/actions/workflows/ci.yml)
 
